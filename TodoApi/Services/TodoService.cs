@@ -13,7 +13,7 @@ namespace TodoApi.Services
             newTodo.Id = Guid.NewGuid();
             newTodo.Title = todo.Title;
             newTodo.Description = todo.Description;
-            newTodo.CreatedDate = DateTime.Now;
+            newTodo.CreatedDate = DateTime.UtcNow;
 
             context.Add(newTodo);
             await context.SaveChangesAsync();
